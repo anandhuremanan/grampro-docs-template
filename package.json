@@ -1,0 +1,23 @@
+{
+  "name": "@grampro/docs-template",
+  "version": "1.0.1",
+  "description": "A minimal, high-performance documentation template.",
+  "bin": {
+    "grampro-docs-template": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "template"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "documentation",
+    "nextjs",
+    "template",
+    "mdx"
+  ],
+  "author": "Grampro",
+  "license": "MIT"
+}
